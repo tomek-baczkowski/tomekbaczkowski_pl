@@ -84,6 +84,12 @@ for f in sorted((SRC / 'pages').glob('*.html')):
 redirects = {
     'aftersales/': 'skuteczny-aftersales/',
     'kombucha/': 'https://kombuczka.pl/',
+    # stara strona WordPress: nurkowanie (06.12.2026)
+    'zostan-nurkiem-z-certyfikatem/': 'turystyka/',
+    'kurs-nurkowania-przykladowy-przebieg/': 'turystyka/',
+    'campy-nurkowe-w-egipcie/': 'turystyka/',
+    'ubrania-dla-nurkow/': 'turystyka/',
+    'fotografia_podwodna/': 'turystyka/',
 }
 for old, new in redirects.items():
     t = OUT / old / 'index.html'
