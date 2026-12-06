@@ -90,6 +90,7 @@ redirects = {
     'campy-nurkowe-w-egipcie/': 'turystyka/',
     'ubrania-dla-nurkow/': 'turystyka/',
     'fotografia_podwodna/': 'turystyka/',
+    'fotografia-na-rejsach/': 'turystyka/',
 }
 for old, new in redirects.items():
     t = OUT / old / 'index.html'

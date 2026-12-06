@@ -8,7 +8,7 @@ Statyczna strona Tomasza Bączkowskiego: aftersales, procesy, wdrożenia system�
 - `src/partials/` – powtarzane bloki (`cta.html`: pasek kontaktu na końcu podstron).
 - `src/layout.html` – nagłówek, menu, stopka i kształty z logo (SVG) wspólne dla wszystkich stron.
 - `src/static/` – CSS, JavaScript, zdjęcia (WebP), kroje pisma, `llms.txt`.
-- `build.py` – składa stronę do folderu `_site/` (Python 3, bez dodatkowych bibliotek). Wstawia twarde spacje po jednoliterowych spójnikach, tworzy `sitemap.xml`, `robots.txt` i przekierowania starych adresów (`/aftersales/`, `/kombucha/`, strony o nurkowaniu ze starego WordPressa → `/turystyka/`).
+- `build.py` – składa stronę do folderu `_site/` (Python 3, bez dodatkowych bibliotek). Wstawia twarde spacje po jednoliterowych spójnikach, tworzy `sitemap.xml`, `robots.txt` i przekierowania starych adresów (`/aftersales/`, `/kombucha/`, strony o nurkowaniu i fotografii z rejsów ze starego WordPressa → `/turystyka/`).
 - `DESIGN.md` – kolory, kroje, odstępy, kształty z logo i komponenty. Nowe elementy projektujemy według niego.
 
 Podgląd lokalnie: `python3 build.py && python3 -m http.server -d _site 8000`, potem http://localhost:8000.
