@@ -51,3 +51,13 @@ Google Analytics 4 (identyfikator `G-KPECM69173`, konto Google Tomka), od 24.11.
 Skrypt `src/static/js/analityka.js` wczytuje GA4 dopiero po zgodzie odwiedzającego (okienko na dole strony, wybór zapamiętany w przeglądarce; link „Ustawienia statystyk” w stopce otwiera je ponownie). Kliknięcia e-mail, telefon i WhatsApp trafiają jako zdarzenia `kontakt_email`, `kontakt_telefon`, `kontakt_whatsapp`. Opis w polityce prywatności. Ten sam plik jest w repozytoriach kombuczka, rowerowy-komprachcice i tomekbaczkowski_pl – zmiany wprowadzać we wszystkich.
 
 Google Search Console: weryfikacja plikiem `src/static/google3c1a9864a3aa46fe.html` (nie usuwać), mapa witryny przesłana 24.11.2026.
+
+### Anonimowy licznik ruchu
+
+`src/static/js/ruch.js` działa na każdej podstronie bez cookies, niezależnie od zgody na Google Analytics. Wysyła wejście (podstrona, źródło), kliknięcia kontaktu i wyjście (czas, przewinięcie) do skryptu Google `licznik/Kod.gs`, który zapisuje je w arkuszu „Ruch – tomekbaczkowski.pl” na koncie Google Tomka. Karty: „Ruch na stronie” (surowe dane) i „Ruch – podsumowanie”.
+
+- Wzór: licznik z repozytorium rowerowy-komprachcice, tu bez rodzaju urządzenia i przeglądarki.
+- Działa tylko pod adresem tomekbaczkowski.pl (nie w podglądzie) i pomija roboty oraz przeglądarki sterowane automatycznie.
+- Testy: wejście z `?utm_source=test`, potem w edytorze skryptu funkcja `usunTestyRuchu`.
+- Zmiana skryptu: wklej `licznik/Kod.gs` w Rozszerzenia → Apps Script, potem Wdróż → Zarządzaj wdrożeniami → edytuj → Nowa wersja. Adres `/exec` (w `src/layout.html`) zostaje ten sam.
+- Wyłączenie licznika: usuń linię z `ruch.js` w `src/layout.html`.

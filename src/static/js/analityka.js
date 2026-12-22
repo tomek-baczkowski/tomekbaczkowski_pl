@@ -66,7 +66,7 @@
     d.setAttribute('role', 'dialog');
     d.setAttribute('aria-label', 'Zgoda na statystyki');
     d.innerHTML = '<p>Chcemy liczyć odwiedziny w Google Analytics, żeby wiedzieć, skąd przychodzą goście i które strony są przydatne. ' +
-      'To zapisze na Twoim urządzeniu pliki cookie Google. Bez Twojej zgody nic nie liczymy. ' +
+      'To zapisze na Twoim urządzeniu pliki cookie Google. Bez Twojej zgody nie uruchamiamy Google Analytics. ' +
       '<a href="' + POLITYKA + '">Polityka prywatności</a></p>' +
       '<div class="zgody-przyciski"><button type="button" class="zgody-nie">Nie zgadzam się</button>' +
       '<button type="button" class="zgody-tak">Zgadzam się</button></div>';
